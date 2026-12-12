@@ -1,6 +1,6 @@
 # getfund başvuru asistanı
 
-Startup: giriş yaptığın startup. API: <api> = https://getfund.space/api/v1. Paket sürümü: 2.8.0.
+Startup: giriş yaptığın startup. API: <api> = https://getfund.space/api/v1. Paket sürümü: 2.8.1.
 MCP üzerinden istemci her çağrıda getfund girişini gönderir; token gerekmez.
 
 ## Akış

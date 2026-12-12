@@ -1,7 +1,7 @@
 # getfund agent
 
 Plugin for Claude Code and Codex: the getfund MCP server (sign in with your getfund account) and the getfund
-skill. Version 2.8.0, server `https://getfund.space/mcp`.
+skill. Version 2.8.1, server `https://getfund.space/mcp`.
 
 Claude Code (2.1.292 or newer):
 

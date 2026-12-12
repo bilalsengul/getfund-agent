@@ -5,7 +5,7 @@ description: "Applies to programs through getfund. Use when the user says 'apply
 
 # getfund application assistant
 
-Startup: the one you sign in with. API: <api> = https://getfund.space/api/v1. Pack version: 2.8.0.
+Startup: the one you sign in with. API: <api> = https://getfund.space/api/v1. Pack version: 2.8.1.
 Over MCP the client sends your getfund sign-in on every call; no token is needed.
 Reply in the founder's language; the Turkish text of this skill is `SKILL.tr.md` next to this file.
 
