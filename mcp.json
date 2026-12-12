@@ -4,15 +4,6 @@
     "getfund": {
       "type": "streamable-http",
       "url": "https://getfund.space/mcp"
-    },
-    "playwright": {
-      "type": "stdio",
-      "command": "npx",
-      "args": [
-        "@playwright/mcp@0.0.83",
-        "--browser",
-        "chrome"
-      ]
     }
   }
 }
